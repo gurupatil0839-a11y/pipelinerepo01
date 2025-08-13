@@ -2,9 +2,9 @@ version: 0.0
 os: linux
 files:
    - source: /index.html
-    destination: /var/www/html/
+     destination: /var/www/html/
 hooks:
    Beforeinstall:
-	- location: abc.sh
-	  timeout: 300
-	  runas: root 
+      - location: abc.sh
+        timeout: 300
+        runas: root 
